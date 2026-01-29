@@ -6,7 +6,7 @@ By using our Services you are agreeing to the following Privacy Policy.
 
 Effective as of: April 8th, 2025.
 
-1. Introduction
+1\. Introduction
 
 (1) Early Morning Studio AB (&quot;Company&quot; or &quot;We&quot;) respects your privacy and is committed to protecting it through our compliance with this policy. We are also committed to protecting your privacy in accordance with the principles laid out in the applicable legislation. This policy describes the types of information we may collect from you or that you may provide when you use our website, applications or services, including, without limitation, the game &quot;Vampire&#39;s Fall 2&quot; (our &quot;Service&quot; or &quot;Website&quot;) and our practices for collecting, using, maintaining, protecting, and disclosing that information. This policy applies to information we collect: (a) on this Service; and (b) in email, text, and other electronic messages between you and this Service. This policy does not apply to any information collected by: (a) us offline or through any other means, including on any other website or application operated by Company or any third party (including our affiliates or subsidiaries); and (b) any third party, including through any application or content that may link to or be accessible from or in the Services.
 
@@ -14,7 +14,7 @@ Effective as of: April 8th, 2025.
 
 (3) Our Service is not intended for children under 13 years of age. No one under age 13 may provide any information to the Service. We do not knowingly collect Personal Information from persons under 13. If you are under 18 and unless your consent is given or authorized by the holder of your parental responsibility in accordance with applicable law (if you are between the ages of 13 and 18), do not use or provide any information on this Service or on or through any of its features, use any of the interactive or public comment features of this Service or provide any information about yourself to us. If you believe we might have any information from or about anyone under 13, please contact us at the e-mail at the bottom of this Privacy Policy.
 
-2. Information We Collect About You and How We Collect It
+2\. Information We Collect About You and How We Collect It
 
 (1) We may collect several types of information from and about users of our Service, including information: (a) by which you may be personally identified, such as your name, e-mail address, telephone number, credit card and payment information and billing address (&quot;Personal Information&quot;); (b) that is about you but individually does not identify you; and/or (c) about your internet connection, the equipment you use to access our Service and usage details.
 
@@ -22,13 +22,13 @@ Effective as of: April 8th, 2025.
 
 (3) We may also collect information provided by third parties, including, without limitation, websites or other services that post our advertising materials.
 
-3. Information You Provide to Us
+3\. Information You Provide to Us
 
 (1) The information we collect on or through our Service may include: (a) information that you provide by filling in forms on our Service, including information provided at the time of registering to use our Service, requesting services or report a problem with our Service; (b) records and copies of your correspondence (including email addresses and voice call details), if you contact us; (c) details of transactions you carry out through our Service, as you may be required to provide financial information; and (d) your response to surveys we may ask you to complete.
 
 (2) We may also receive Personal Information that you provide when you place an order within our Services and the order is processed by another party, such as the payment processor. Such Personal Information may include billing and payment information.
 
-4. Information We Collect Through Automatic Data Collection Technologies
+4\. Information We Collect Through Automatic Data Collection Technologies
 
 (1) As you navigate through and interact with our Service or with any of our advertising materials on third party services, we may use automatic data collection technologies to collect certain information about your equipment, interactions with the Services, and patterns, including, without limitation: (a) details of your visits to our Service, including traffic data, location data, and other communication data and the resources that you access and use on the Service; and (b) information about your computer and internet connection, including your IP address, operating system, and device type.
 
@@ -46,7 +46,7 @@ Effective as of: April 8th, 2025.
 
 (d) Google Analytics and Other Similar Services. _We may use Google Analytics and other similar services that use cookies to help us analyze how users interact with our Services and improve your experience in it._
 
-5. Third-Party Use of Cookies and Other Tracking Technologies
+5\. Third-Party Use of Cookies and Other Tracking Technologies
 
 (1) Some content or applications, including advertisements, on the Services are served by third-parties, including advertisers, ad networks and servers, content providers, and application providers. These third parties may use cookies or other tracking technologies to collect information about you when you use our Service. The information they collect may be associated with your Personal Information or they may collect information, including Personal Information, about your online activities over time and across different websites and other online services.
 
@@ -64,7 +64,7 @@ Effective as of: April 8th, 2025.
 
 (3) We do not control these third parties&#39; tracking technologies or how they may be used. If you have any questions about an advertisement or other targeted content, you should contact the responsible provider directly.
 
-6. How We Use Your Information
+6\. How We Use Your Information
 
 (1) We use information that we collect about you or that you provide to us, including any Personal Information: (a) to present our Service and its contents to you; (b) to provide you with information, products, or services that you request from us; (c) to fulfill any other purpose for which you provide it; (d) to perform and develop services, deliveries, payments and products in connection with our Service; (e) to carry out our obligations and enforce our rights arising from any contracts entered into between you and us, including for billing, collection, bookkeeping, support and marketing; (f) to notify you about changes to our Service or any products or services we offer or provide through it; (g) to develop our Services and provide better services, including by identifying and correcting technical issues; (h) to deliver and target advertising; (i) in any other way we may describe when you provide the information; and (j) for any other purpose with your consent.
 
@@ -72,7 +72,7 @@ Effective as of: April 8th, 2025.
 
 (3) We will keep your Personal Information in our possession for the period necessary for the fulfillment of our collection purposes, as provided in Section 6 (1) above.
 
-7. Disclosure of Your Information
+7\. Disclosure of Your Information
 
 (1) We may disclose aggregated information about our users, and information that does not identify any individual, without restriction.
 
@@ -80,7 +80,7 @@ Effective as of: April 8th, 2025.
 
 (3) We may also disclose your Personal Information: (a) to comply with any court order, law, or legal process, including to respond to any legal duty, government or regulatory request; (b) to enforce or apply any other agreements, including but not limited to for billing and collection purposes; (c) if we believe disclosure is necessary or appropriate to protect the rights, property, or safety of the Company, our customers, or others, including but not limited to exchanging information with other companies and organizations for the purposes of fraud protection and credit risk reduction.
 
-8. Choices About How We Use and Disclose Your Information
+8\. Choices About How We Use and Disclose Your Information
 
 (1) We strive to provide you with choices regarding the Personal Information you provide to us. We have created mechanisms to provide you with the following control over your information:
 
@@ -92,7 +92,7 @@ Effective as of: April 8th, 2025.
 
 (3) Most, if not all, of the advertisements appearing on the Service, are delivered to you by one of our Web advertising partners (&quot;Ad Serving Partners&quot;). In the course of delivering such advertisements, our Ad Serving Partners may place or recognize a unique cookie on your browser, or place web beacons, JavaScript or other similar technologies on our Service for the purpose of collecting information. Thereafter, information about your visits to the Service, such as your search terms or phrases or the number of times you have viewed an advertisement (but not your name, address, or other Personal Information), is used to deliver targeted advertisements to you, a practice commonly known as &quot;behavioral advertising.&quot; The information collected by our Ad Serving Partners through cookies, web beacons or other similar technologies is anonymous, and our Ad Serving Partners are not authorized to collect any Personal Information about you.
 
-9. Your Privacy Rights
+9\. Your Privacy Rights
 
 (1) Certain jurisdictions may permit certain users of our Service to withdraw its consent to this Privacy Policy. To make such a request, please send an email to the e-mail address at the bottom of this Privacy Policy. Please note that by withdrawing of your consent to this Privacy Policy you will not be able to use our Services. We will process such request in accordance with the applicable law.
 
@@ -100,17 +100,17 @@ Effective as of: April 8th, 2025.
 
 (3) In case of any inobservance with our legal requirements and duties, you have the right to file a complaint with the applicable data protection authority.
 
-10. Data Security
+10\. Data Security
 
 (1) The safety and security of your information also depends on you. Where we have given you a password for access to certain parts of our Service, you are responsible for keeping this password confidential. We require you not to share your password and login details with anyone.
 
 (2) The Company takes the security of your data seriously. Payment Information is generally protected through the use of PCI-DSS-compliant third-party payment processors. For the handling of personal data, we aim at protecting your Personal Information through the use of SSL encryption. Unfortunately, the transmission of information via the internet is not completely secure. Although we do our best to protect your Personal Information, we cannot guarantee the security of your Personal Information transmitted to our Services. Unless otherwise provided in the applicable legislation, any transmission of Personal Information is at your own risk.
 
-11. Transfer to other Countries
+11\. Transfer to other Countries
 
 European Union citizens and others understand and agree that the Personal Information collected may be transferred to third countries, as some third parties, affiliates and subsidiaries supporting our business may be located in these countries. Your Personal Information may therefore be subject to privacy laws that are different from those in your country of residence. Please note that some countries may not offer the same type of protection and privacy for Personal Information provided.
 
-12. Notice to European Union Residents
+12\. Notice to European Union Residents
 
 _Legal Basis for Processing Personal Data under the General Data Protection Regulation (GDPR)_
 
@@ -122,19 +122,19 @@ _Your Data Protection Rights under the General Data Protection Regulation (GDPR)
 
 (3) For any requests relating to your rights under the GDPR, please notify us at the email address at the bottom of this page. Furthermore, you have the right to complain to a Data Protection Authority about our collection and use of your Personal Information.
 
-13. Privacy Policies of Linked Sites and Apps
+13\. Privacy Policies of Linked Sites and Apps
 
 Our Services may contain links to third-party websites or applications. We are not responsible for the privacy practices or the content of such third parties. Please note that, once you leave our Service, third parties&#39; privacy policies will apply to any information collected. If you have any questions about how these other websites or applications use your information, you should review their policies and contact them directly.
 
-14. Changes to Our Privacy Policy
+14\. Changes to Our Privacy Policy
 
 It is our practice to post any changes we make to our privacy policy on this page. If we make material changes to how we treat our users&#39; Personal Information, we will notify you by updating our Privacy Policy on the Service. Any changes will be automatically effective after 30 days of update on the Service. You are responsible for periodically visiting our Service and this privacy policy to check for any changes.
 
-15. Governing Law and Dispute Resolution
+15\. Governing Law and Dispute Resolution
 
 This Privacy Policy and any dispute arising hereunder will be governed by the laws of Sweden without regard to its choice of law or conflicts of law principles. Both you and the Company agree that all claims and disputes arising out of or relating to this Privacy Policy will be litigated exclusively in the courts located in Sweden.
 
-16. Contact Information
+16\. Contact Information
 
 To ask questions or comment about this privacy policy and our privacy practices, contact us at:
 
